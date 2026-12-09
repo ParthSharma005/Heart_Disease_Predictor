@@ -49,3 +49,4 @@ Simply go to https://heart-disease-predictor-by-parthsharma005.streamlit.app/
 ## Disclaimer
 
 This project is for learning and educational purposes only. It is **not** a medical tool and should not be used for diagnosis. Please consult a qualified doctor for any health concerns.
+Dataset courtesy of https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset
